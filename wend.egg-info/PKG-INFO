@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: wend
+Version: 0.2.0
+Summary: Spatial e-ink terminal overlays for X11
+Requires-Python: >=3.11
+Requires-Dist: python-xlib

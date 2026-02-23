@@ -1,0 +1,18 @@
+[build-system]
+requires      = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name            = "wend"
+version         = "0.2.0"
+description     = "Spatial e-ink terminal overlays for X11"
+requires-python = ">=3.11"
+dependencies    = ["python-xlib"]
+
+[project.scripts]
+wendd = "wend.daemon:main"
+wend  = "wend.cli:main"
+
+[tool.setuptools.packages.find]
+where   = ["."]
+include = ["wend*"]

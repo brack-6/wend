@@ -1,0 +1,7 @@
+pyproject.toml
+ghost_terminal.egg-info/PKG-INFO
+ghost_terminal.egg-info/SOURCES.txt
+ghost_terminal.egg-info/dependency_links.txt
+ghost_terminal.egg-info/entry_points.txt
+ghost_terminal.egg-info/requires.txt
+ghost_terminal.egg-info/top_level.txt

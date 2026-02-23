@@ -1,0 +1,25 @@
+# ghost config — copy to ~/.config/ghost/config.toml
+
+[global]
+idle_opacity = 0.22
+bg_alpha     = 0.88
+font_family  = "JetBrains Mono"
+font_size    = 13
+scrollback   = 10000
+shell        = "/bin/bash"
+
+[global.hotkeys]
+toggle_1     = "super+1"
+toggle_2     = "super+2"
+toggle_3     = "super+3"
+quick        = "super+grave"
+dissolve_all = "super+Escape"
+
+[ghosts.1]
+x = 80;  y = 80;  width = 900;  height = 550
+
+[ghosts.2]
+x = 240; y = 160; width = 800;  height = 480
+
+[ghosts.3]
+x = 400; y = 240; width = 700;  height = 420

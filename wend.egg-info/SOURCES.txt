@@ -1,0 +1,13 @@
+pyproject.toml
+wend/__init__.py
+wend/cli.py
+wend/daemon.py
+wend/state.py
+wend/tether.py
+wend/window.py
+wend.egg-info/PKG-INFO
+wend.egg-info/SOURCES.txt
+wend.egg-info/dependency_links.txt
+wend.egg-info/entry_points.txt
+wend.egg-info/requires.txt
+wend.egg-info/top_level.txt

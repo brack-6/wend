@@ -1,0 +1,3 @@
+[console_scripts]
+wend = wend.cli:main
+wendd = wend.daemon:main
